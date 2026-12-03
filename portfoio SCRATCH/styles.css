@@ -1,3 +1,38 @@
+.hero-section .nav-link,
+.hero-section .nav-link,
+.hero-section .nav-link,
+.hero-section .nav-link.active,
+.hero-section .nav-link.disabled
+ {
+  Font-family: "Quicksand", sans-serif;
+  font-size: 16px;
+  font-weight: 400;  
+  color: #555;
+}
+
 h1 {
-color: red;
+  font-family: "Quicksand", sans-serif;
+  font-size: 53px;
+  font-weight: 700;
+  color: #333;
+}
+
+h1 {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 300; /* Light, as used in the "UX focus builder" header */
+}
+
+.hero-section p {
+  font-family: "Quicksand", sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+  color: #555;
+}
+
+.skill-item {
+  border-radius: 6px;
+  padding: 24px;
+  border: 1px solid #aaa;
+  margin: 0;
+  background: #fff;
 }
