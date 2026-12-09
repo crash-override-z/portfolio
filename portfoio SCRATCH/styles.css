@@ -10,10 +10,10 @@
   color: #555;
 }
 
-h1 {
+h4 {
   font-family: "Quicksand", sans-serif;
   font-size: 53px;
-  font-weight: 700;
+  font-weight: 100;
   color: #333;
 }
 
@@ -74,7 +74,7 @@ html[data-bs-theme="dark"] .skill-item {
   border-radius: 10px;
   margin-bottom: 25px;
   margin-top: 10px;
-  padding: 8px10px;
+  padding: 8px 10px;
 }
 
 body::before {
@@ -99,4 +99,21 @@ body::before {
 body > * {
   position: relative;
   z-index: 1;
+}
+
+.Skill_Pill {
+  border-radius: 6px;
+}
+
+
+/* Additional styles for the Facts_Container and skill pill */
+.Facts_Container .skill-pill {
+  font-family: "Quicksand", sans-serif;
+  color: #555;
+  background-color: #aaa;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 300;
+  padding: 4px 8px;
+  border: 1px solid #989898;
 }
