@@ -10,6 +10,27 @@
   color: #555;
 }
 
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid rgba(80, 80, 80, 0.12);
+}
+
+.top-nav {
+  background-color: #ffffff;
+  color: #fff;
+  margin-bottom: 25px;
+  margin-top: 10px;
+  padding: 8px 10px;
+}
+
+.top-nav .nav-link {
+  color: #555;
+}
+
+.top-nav #theme-icon {
+  color: #555;
+}
+
 h4 {
   font-family: "Quicksand", sans-serif;
   font-size: 53px;
@@ -19,7 +40,7 @@ h4 {
 
 h1 {
   font-family: "Quicksand", sans-serif;
-  font-weight: 300; /* Light, as used in the "UX focus builder" header */
+  font-weight: 500; /* Light, as used in the "UX focus builder" header */
 }
 
 .hero-section p {
@@ -56,9 +77,12 @@ html[data-bs-theme="dark"] h1 {
 
 
 /* DARK MODE STYLES */
-html[data-bs-theme="dark"] .hero-section p,
+html[data-bs-theme="dark"] .hero-section p {
+color: #eee;
+}
+
 html[data-bs-theme="dark"] .nav-link {
-  color: #ccc;
+  color: #555;
 }
 
 html[data-bs-theme="dark"] .skill-item {
@@ -67,15 +91,7 @@ html[data-bs-theme="dark"] .skill-item {
   border-color: #555;
 }
 
-/* DARK MODE STYLES */
-.top-nav {
-  background-color: #e5ead7;
-  color: #fff;
-  border-radius: 10px;
-  margin-bottom: 25px;
-  margin-top: 10px;
-  padding: 8px 10px;
-}
+
 
 body::before {
   content: "";
@@ -110,10 +126,16 @@ body > * {
 .Facts_Container .skill-pill {
   font-family: "Quicksand", sans-serif;
   color: #555;
-  background-color: #aaa;
+  background-color: #ffffff;
   border-radius: 25px;
   font-size: 14px;
   font-weight: 300;
   padding: 4px 8px;
   border: 1px solid #989898;
 }
+
+.skill-pill i {
+  background-color: #ffffff;
+}
+
+   
